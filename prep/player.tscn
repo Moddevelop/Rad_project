@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cym48je4mpauw"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_g7b7a"]
+radius = 0.69234437
+
+[node name="player" type="RigidBody3D" unique_id=410601059]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1927340555]
+shape = SubResource("SphereShape3D_g7b7a")
